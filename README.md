@@ -45,3 +45,4 @@ Entries marked `sample: true` are placeholders and carry a "Sample text" tag. To
 - `src/tamilNaduMap.ts`: the Tamil Nadu outline for the home page map, generated from Natural Earth data (public domain), and the pin of each city on it. A new city needs a pin here, placed inside the outline and inside its own district (100 map units are one degree of latitude), and the district's id in `WORK_SITES`.
 - `src/tamilNaduDistricts.ts`: the 38 district outlines in the same map units, generated from geoBoundaries data (the credit and licence are in its header). It is a separate chunk of code, fetched when the map is about to scroll into view.
 - `vite.config.ts`: the build, including the sitemap, robots.txt, canonical links and structured data.
+# nri
